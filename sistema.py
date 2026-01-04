@@ -1,6 +1,10 @@
 from lib.interface import *
+
+from lib.arquivo import *
 from time import  sleep
 #cabecalho('Testando 123')
+
+arq = 'cursoemvideo.txt'
 while True:
     resposta = menu(['Ver pessoas cadastradas', 'Cadastrar novas pessoas pessoas', 'Sair do sistema'])
     if resposta == 1:
