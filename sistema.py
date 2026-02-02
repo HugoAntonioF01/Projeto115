@@ -12,14 +12,18 @@ if not arquivoExiste(arq):
 while True:
     resposta = menu(['Ver pessoas cadastradas', 'Cadastrar novas pessoas pessoas', 'Sair do sistema'])
     if resposta == 1:
-
-        # cabecalho('Opcão 1')
+        #cabecalho('Opcão1')
         lerArquivo(arq)
+
     elif resposta == 2:
-        cabecalho('Opção 2')
+        cabecalho('Novo Cadastro')
+        nome = str(input('Nome:'))
+        idade = leia_int('Idade: ')
+        cadastrar(arq, nome, idade)
     elif resposta == 3:
         cabecalho('Saindo do sistema... Até logo!')
         break
+
     else:
         print('Erro! Digite uma opção valida!')
     sleep(2)
